@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react'
-import { useGetTodosURQuery } from './todosApi_ur'
+import { executeRedo, executeUndo, useGetTodosURQuery } from './todosApi_ur'
 import { useAppDispatch, useAppSelector } from '../store/store'
 import { selectTodosURIds, setSearchFilter, setStatusFilter, setTodosUR } from './TodosURSlice'
 
@@ -26,6 +26,8 @@ const TodosUR = () => {
           <option value="completed">Completed</option>
           <option value="inCompleted">Not Completed</option>
         </select>
+        <button onClick={() => dispatch(executeUndo())}>undo</button>
+        <button onClick={() => dispatch(executeRedo())}>redo</button>
         {
            ids.map(id => <RowUR key={id} id={id}></RowUR>)
         }

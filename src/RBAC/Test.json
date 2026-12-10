@@ -1,0 +1,21 @@
+{
+  "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
+  "expiresIn": 900,
+  "user": {
+    "id": "usr_982341",
+    "name": "Ananya Sharma",
+    "email": "ananya.s@company.com",
+    "tenantId": "org_razorpay_blr",
+    "roles": ["OPERATIONS_MANAGER", "SUPPORT_LEAD"],
+    "permissions": [
+      "order:view",
+      "order:refund",
+      "order:cancel",
+      "customer:view",
+      "reports:export"
+    ],
+    "featureFlags": {
+      "enableBulkRefunds": true
+    }
+  }
+}

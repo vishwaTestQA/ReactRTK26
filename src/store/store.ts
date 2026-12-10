@@ -4,13 +4,15 @@ import { useDispatch, type TypedUseSelectorHook, useSelector } from "react-redux
 import { baseApi } from "./baseApi";
 import { baseApiUR } from "../TodosUndoRedo/todosApi_ur";
 import { todosURReducer } from "../TodosUndoRedo/TodosURSlice";
+import { todosHistoryReducer } from "../TodosUndoRedo/todoHistory.slice";
 
 export const store = configureStore({
     reducer: {
         [baseApi.reducerPath] : baseApi.reducer,
         [baseApiUR.reducerPath] : baseApiUR.reducer,
         todo: todoReducer,
-        todosUR: todosURReducer
+        todosUR: todosURReducer,
+        todosHistory: todosHistoryReducer
     },
     middleware: (getDefault) => getDefault().concat([baseApi.middleware, baseApiUR.middleware]),
 })

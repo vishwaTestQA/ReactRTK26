@@ -77,13 +77,13 @@ function memoizeObjectFn(fn){
    }
 }
 
-const memoizeobjFnRes = memoizeObjectFn((a,b) => a+b)
-console.log(memoizeobjFnRes(10,20))
-console.log(memoizeobjFnRes(20,10))
-console.log(memoizeobjFnRes(100,20))
-console.log(memoizeobjFnRes(50,20))
-console.log(memoizeobjFnRes(50,20))
-console.log(memoizeobjFnRes(50,20))
+// const memoizeobjFnRes = memoizeObjectFn((a,b) => a+b)
+// console.log(memoizeobjFnRes(10,20))
+// console.log(memoizeobjFnRes(20,10))
+// console.log(memoizeobjFnRes(100,20))
+// console.log(memoizeobjFnRes(50,20))
+// console.log(memoizeobjFnRes(50,20))
+// console.log(memoizeobjFnRes(50,20))
 
 
 //real time ex
@@ -110,9 +110,11 @@ const exeOnce = (fn) => {
     }
 }
 
-const exeOnceRes = exeOnce(() => Math.random())
+// const exeOnceRes = exeOnce(() => Math.random())
 
-console.log(exeOnceRes(100))
-console.log(exeOnceRes(1001))
-console.log(exeOnceRes(1002))
-console.log(exeOnceRes(1003))
+// console.log(exeOnceRes(100))
+// console.log(exeOnceRes(1001))
+// console.log(exeOnceRes(1002))
+// console.log(exeOnceRes(1003))
+
+

@@ -11,7 +11,8 @@ const RowUR = ({ id }: { id: number }) => {
   const [toggleTodoStatus] = useToggleTodoStatusMutation()
 
   const handleToggleStatus = () => {
-    setTimeout(() => toggleTodoStatus({id, completed: !todosURById?.completed}), 3000)
+    setTimeout(() => 
+       toggleTodoStatus({id, completed: !todosURById?.completed}), 300)
   }
 
   return (
